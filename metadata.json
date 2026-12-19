@@ -1,0 +1,6 @@
+{
+  "name": "Meridian SMC",
+  "description": "Plataforma institucional de análisis SMC/ICT para BTCUSDT con filtro macro DXY, backtest automático de FVG, analista IA Gemini e integración con Discord.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
